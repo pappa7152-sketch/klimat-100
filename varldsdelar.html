@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Världsdelar – Jämför regioner</title>
+  <meta name="description" content="Interaktiv sida för att jämföra klimatförändring mellan olika världsdelar." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Start">
+        <div class="brand-badge" aria-hidden="true"></div>
+        <div class="brand-text">
+          <strong>Klimatförändringen</strong>
+          <span>Världsdelar</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Huvudmeny">
+        <a href="index.html">Start</a>
+        <a href="globalt.html">Globalt</a>
+        <a href="sverige.html">Sverige</a>
+        <a href="grader.html">Gradnivåer</a>
+        <a class="active" href="varldsdelar.html">Världsdelar</a>
+        <a href="kallor-gdpr.html">Källor & integritet</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Jämför världsdelar</h1>
+        <p>
+          Välj region och justera året. Grafen visar utevcklingen för angivna årtal.
+        </p>
+
+        <div class="panel" aria-label="Grafpanel">
+          <div class="controls" style="margin: 0 0 12px 0;">
+            <label for="regionSelect"><strong>Region:</strong></label>
+            <select id="regionSelect" style="padding:8px;border-radius:10px;border:1px solid var(--border);background:#112519;color:var(--text);">
+              <option value="global">Globalt</option>
+              <option value="europa">Europa</option>
+              <option value="afrika">Afrika</option>
+              <option value="asien">Asien</option>
+              <option value="nordamerika">Nordamerika</option>
+              <option value="sydamerika">Sydamerika</option>
+              <option value="oceanien">Oceanien</option>
+            </select>
+          </div>
+
+          <h2 data-graph-title>Trend till och med 2020</h2>
+          <div class="data-source">
+
+          <strong>Datakälla:</strong>
+          Berkeley Earth – Regional Surface Temperature (TAVG). 
+          Temperaturavvikelser (anomali) relativt referensperiod 1951–1980.
+          <br>
+          <a href="https://berkeleyearth.org/data/" target="_blank" rel="noreferrer noopener">
+           Läs mer och se originaldata
+          </a>
+          </div>
+
+          <canvas id="chart" width="980" height="460" aria-label="Graf över temperaturtrend" role="img"></canvas>
+
+          <div class="controls" style="flex-direction: column; align-items: flex-start; gap:8px;">
+
+           <div>
+           <label for="startYear"><strong>Startår:</strong></label>
+           <input type="range" id="startYear" min="1900" max="2020" value="1900" />
+            <span id="startYearLabel">1900</span>
+           </div>
+
+           <div>
+           <label for="endYear"><strong>Slutår:</strong></label>
+            <input type="range" id="endYear" min="1900" max="2020" value="2020" />
+            <span id="endYearLabel">2020</span>
+           </div>
+
+          </div>
+
+        <div class="source-box">
+          <h3>Källor</h3>
+          <ul>
+            <li>
+              <a href="https://www.eea.europa.eu/en/analysis/indicators/global-and-european-temperatures"
+                 target="_blank" rel="noreferrer noopener">
+                EEA – Global and European temperatures
+              </a>
+            </li>
+            <li>
+              <a href="https://berkeleyearth.org/data/" target="_blank" rel="noreferrer noopener">
+                Berkeley Earth – Data
+              </a>
+            </li>
+            <li><a href="kallor-gdpr.html">Alla källor samlade</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Världsdelar</strong><br />
+        <small>Interaktiv jämförelse med gradskala.</small>
+      </div>
+      <div>
+        <small><a href="kallor-gdpr.html">Källor & integritet</a></small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/graph.js"></script>
+  <script src="assets/js/common.js"></script>
+</body>
+</html>

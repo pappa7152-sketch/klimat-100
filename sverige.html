@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sverige – Temperaturtrend</title>
+  <meta name="description" content="Interaktiv graf över temperaturtrend för Sverige med val av start- och slutår." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Start">
+        <div class="brand-badge" aria-hidden="true"></div>
+        <div class="brand-text">
+          <strong>Klimatförändringen</strong>
+          <span>Sverige</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Huvudmeny">
+        <a href="index.html">Start</a>
+        <a href="globalt.html">Globalt</a>
+        <a class="active" href="sverige.html">Sverige</a>
+        <a href="grader.html">Gradnivåer</a>
+        <a href="varldsdelar.html">Världsdelar</a>
+        <a href="kallor-gdpr.html">Källor & integritet</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Temperaturtrend i Sverige</h1>
+        <p>
+          Välj start- och slutår för att jämföra olika perioder. Grafen visar temperaturavvikelse (anomali) i °C.
+        </p>
+
+        <div class="data-source">
+          <strong>Datakälla:</strong>
+          <a href="https://www.smhi.se/kunskapsbanken/klimat" target="_blank" rel="noopener noreferrer">
+            SMHI – Klimat (bakgrund och fakta)
+          </a>
+        </div>
+
+        <h2 data-graph-title>Sverige: 1900–2020</h2>
+
+        <div class="chart-wrap">
+          <canvas id="chart" width="980" height="460" aria-label="Graf över temperaturtrend" role="img"></canvas>
+        </div>
+
+        <div class="controls" style="flex-direction: column; align-items: flex-start; gap: 10px;">
+          <div>
+            <label for="startYear"><strong>Startår:</strong></label>
+            <input type="range" id="startYear" min="1900" max="2020" value="1900" />
+            <span id="startYearLabel">1900</span>
+          </div>
+
+          <div>
+            <label for="endYear"><strong>Slutår:</strong></label>
+            <input type="range" id="endYear" min="1900" max="2020" value="2020" />
+            <span id="endYearLabel">2020</span>
+          </div>
+        </div>
+
+        <div class="note">
+          <strong>Tips:</strong> Testa att jämföra 1900–1950 mot 1970–2020 för att se hur trenden ändras.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Klimatförändringen på 100 år</strong><br />
+        <small>Interaktivt, källbaserat och utan spårning.</small>
+      </div>
+      <div>
+        <small><a href="kallor-gdpr.html">Källor & integritet</a></small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/graph.js"></script>
+  <script src="assets/js/common.js"></script>
+</body>
+</html>

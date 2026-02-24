@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Klimatförändringen på 100 år</title>
+  <meta name="description" content="En interaktiv och faktabaserad webbplats om hur klimatet förändrats under de senaste 100 åren." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Start">
+        <div class="brand-badge" aria-hidden="true"></div>
+        <div class="brand-text">
+          <strong>Klimatförändringen</strong>
+          <span>100 år i data</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Huvudmeny">
+        <a class="active" href="index.html">Start</a>
+        <a href="globalt.html">Globalt</a>
+        <a href="sverige.html">Sverige</a>
+        <a href="grader.html">Gradnivåer</a>
+        <a href="varldsdelar.html">Världsdelar</a>
+        <a href="kallor-gdpr.html">Källor & integritet</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Hur klimatet förändrats de senaste 100 åren</h1>
+        <p>
+          Utforska temperaturtrender över tid med interaktiva grafer.
+          Välj år, jämför perioder och se skillnader mellan globalt, Sverige och olika världsdelar.
+        </p>
+
+        <div aria-label="Innehåll">
+          <span class="tag">Interaktiva grafer</span>
+          <span class="tag">Årval</span>
+          <span class="tag">Regionval</span>
+          <span class="tag">Tydliga källor</span>
+          <span class="tag">Ingen spårning</span>
+        </div>
+
+        <div class="slideshow" id="slideshow" tabindex="0" aria-label="Bildspel med rubrik och text">
+
+          <div class="slide active" role="group" aria-label="Slide 1" aria-hidden="false">
+            <div class="slide-content">
+              <h2>Is &amp; havsnivå</h2>
+              <p>
+                När is förloras bidrar det till havsnivåhöjning och förändrar ekosystem.
+                Utforska temperaturtrenden i <a href="globalt.html">Globalt</a>.
+              </p>
+            </div>
+            <div class="slide-media">
+              <figure>
+                <img src="assets/img/is-petermann.jpg" alt="Glaciär/isområde." loading="eager" decoding="async">
+                <figcaption>Bild: Google.com</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="slide" role="group" aria-label="Slide 2" aria-hidden="true">
+            <div class="slide-content">
+              <h2>Skogsbränder</h2>
+              <p>
+                Värme och torka kan öka risken för bränder i många regioner.
+                Jämför regioner i <a href="varldsdelar.html">Världsdelar</a>.
+              </p>
+            </div>
+            <div class="slide-media">
+              <figure>
+                <img src="assets/img/brand-forest.jpg" alt="Skogsbrand." loading="lazy" decoding="async">
+                <figcaption>Bild: Google.com</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="slide" role="group" aria-label="Slide 3" aria-hidden="true">
+            <div class="slide-content">
+              <h2>Översvämningar</h2>
+              <p>
+                Intensiv nederbörd och höga flöden kan ge översvämningar.
+                Se kopplingen till gradtal i <a href="grader.html">Gradnivåer</a>.
+              </p>
+            </div>
+            <div class="slide-media">
+              <figure>
+                <img src="assets/img/oversvamning.jpg" alt="Översvämning i stadsmiljö." loading="lazy" decoding="async">
+                <figcaption>Bild: Google.com</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="slide" role="group" aria-label="Slide 4" aria-hidden="true">
+            <div class="slide-content">
+              <h2>Torka</h2>
+              <p>
+                Torka påverkar jordbruk, vattenresurser och naturmiljö.
+                Se Sverige + SMHI-länkar i <a href="sverige.html">Sverige</a>.
+              </p>
+            </div>
+            <div class="slide-media">
+              <figure>
+                <img src="assets/img/torka-mark.jpg" alt="Torr mark med sprickor." loading="lazy" decoding="async">
+                <figcaption>Bild: Google.com</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="slideshow-controls" aria-label="Bildspelskontroller">
+            <button class="slideshow-btn" type="button" data-prev aria-label="Föregående bild">‹</button>
+            <button class="slideshow-btn" type="button" data-play aria-label="Pausa eller spela bildspel">Pausa</button>
+            <button class="slideshow-btn" type="button" data-next aria-label="Nästa bild">›</button>
+          </div>
+
+          <div class="slideshow-dots" aria-label="Välj bild">
+            <button class="dot" type="button" aria-label="Gå till bild 1" aria-current="true"></button>
+            <button class="dot" type="button" aria-label="Gå till bild 2" aria-current="false"></button>
+            <button class="dot" type="button" aria-label="Gå till bild 3" aria-current="false"></button>
+            <button class="dot" type="button" aria-label="Gå till bild 4" aria-current="false"></button>
+          </div>
+
+          <div class="slideshow-tip">
+            Tips: Använd pilarna (← / →) för att byta bild. Mellanslag pausar/spelar.
+          </div>
+        </div>
+
+        <h2>Fakta &amp; källor</h2>
+        <p>Källor är tydliga och klickbara. Se <a href="kallor-gdpr.html">Källor &amp; integritet</a>.</p>
+
+        <h2>Integritet</h2>
+        <p>Ingen spårning, inga cookies, inga formulär.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Klimatförändringen på 100 år</strong><br />
+        <small>Interaktivt, källbaserat och utan spårning.</small>
+      </div>
+      <div>
+        <small><a href="kallor-gdpr.html">Källor &amp; integritet</a></small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/slideshow.js"></script>
+  <script src="assets/js/common.js"></script>
+</body>
+</html>
